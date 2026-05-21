@@ -1,19 +1,37 @@
 {
   "stats": {
+    "minecraft:used": {
+      "minecraft:grass_block": 76,
+      "minecraft:repeater": 3,
+      "minecraft:lever": 2,
+      "minecraft:oak_button": 1,
+      "minecraft:red_bed": 1,
+      "minecraft:mangrove_log": 8,
+      "minecraft:redstone": 29,
+      "minecraft:smithing_table": 1,
+      "minecraft:tnt": 12,
+      "minecraft:sticky_piston": 5,
+      "minecraft:chest": 2,
+      "minecraft:crafting_table": 1,
+      "minecraft:dark_oak_trapdoor": 8,
+      "minecraft:anvil": 1
+    },
     "minecraft:custom": {
-      "minecraft:time_since_rest": 731,
-      "minecraft:walk_one_cm": 423,
-      "minecraft:leave_game": 1,
+      "minecraft:interact_with_crafting_table": 1,
+      "minecraft:time_since_rest": 9812,
+      "minecraft:walk_one_cm": 10873,
+      "minecraft:leave_game": 2,
       "minecraft:walk_under_water_one_cm": 894,
-      "minecraft:play_time": 731,
-      "minecraft:jump": 9,
-      "minecraft:time_since_death": 731,
-      "minecraft:sprint_one_cm": 244,
+      "minecraft:play_time": 9812,
+      "minecraft:jump": 51,
+      "minecraft:time_since_death": 9812,
+      "minecraft:sprint_one_cm": 8068,
       "minecraft:swim_one_cm": 672,
-      "minecraft:total_world_time": 1265,
-      "minecraft:fly_one_cm": 25499,
+      "minecraft:total_world_time": 11459,
+      "minecraft:fly_one_cm": 88739,
       "minecraft:walk_on_water_one_cm": 51,
-      "minecraft:sneak_time": 7
+      "minecraft:crouch_one_cm": 906,
+      "minecraft:sneak_time": 546
     },
     "minecraft:picked_up": {
       "minecraft:apple": 3,
@@ -21,6 +39,8 @@
       "minecraft:stone_axe": 1,
       "minecraft:mangrove_log": 4,
       "minecraft:birch_log": 1,
+      "minecraft:lever": 1,
+      "minecraft:redstone": 1,
       "minecraft:bread": 2
     }
   },
